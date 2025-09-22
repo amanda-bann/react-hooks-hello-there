@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-hooks-hello-there/static/css/main.2777f1da.css",
+    "main.js": "/react-hooks-hello-there/static/js/main.5b405948.js",
+    "index.html": "/react-hooks-hello-there/index.html",
+    "main.2777f1da.css.map": "/react-hooks-hello-there/static/css/main.2777f1da.css.map",
+    "main.5b405948.js.map": "/react-hooks-hello-there/static/js/main.5b405948.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2777f1da.css",
+    "static/js/main.5b405948.js"
+  ]
+}
