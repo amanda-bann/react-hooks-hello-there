@@ -11,6 +11,15 @@ const App = () => {
     evening: "Amazing! 🌙",
   };
 
+  // useEffect(() => {
+  //   console.log("hello- this useEffect has no dependency array")
+  // });
+  //  useEffect(() => {
+  //   console.log("empty dependency array")
+  // }, []);
+    useEffect(() => {
+    console.log("one dependency array - personType changed")
+  }, [personType]);
   // experiment with useEffect here!
 
   return (
